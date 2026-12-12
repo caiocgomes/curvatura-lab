@@ -1,0 +1,41 @@
+
+## R = 0 em todas as métricas
+  O escalar de Ricci se anula para qualquer métrica da biblioteca.
+  domínio: ds, flrw, rn, schwarzschild
+  status: MORTA
+  contraexemplo: ds em {'H': 1.0, 'r': 0.5, 'theta': 1.5707963267948966}
+  valores: R=12, Ricci2=36, K=24, C2=0
+
+## K = C2 em todas as métricas
+  Kretschmann e Weyl ao quadrado coincidem em qualquer métrica.
+  domínio: ds, flrw, rn, schwarzschild
+  status: MORTA
+  contraexemplo: ds em {'H': 1.0, 'r': 0.5, 'theta': 1.5707963267948966}
+  valores: R=12, Ricci2=36, K=24, C2=0
+
+## K = C2 no vácuo
+  No vácuo, o tensor de Riemann é o tensor de Weyl.
+  domínio: schwarzschild
+  status: SOBREVIVE
+
+## C2 = 0 em métricas conformemente planas
+  de Sitter e FLRW têm Weyl nulo.
+  domínio: ds, flrw
+  status: SOBREVIVE
+
+## K >= Ricci2 em todas as métricas
+  Kretschmann domina o quadrado do Ricci em qualquer métrica.
+  domínio: ds, flrw, rn, schwarzschild
+  status: MORTA
+  contraexemplo: ds em {'H': 1.0, 'r': 0.5, 'theta': 1.5707963267948966}
+  valores: R=12, Ricci2=36, K=24, C2=0
+
+## R^2 <= 4 Ricci2 em todas as métricas
+  O escalar de Ricci não pode ser grande demais para o tamanho do Ricci.
+  domínio: ds, flrw, rn, schwarzschild
+  status: SOBREVIVE
+
+## K >= |C2| em todas as métricas
+  A parte de Weyl não supera o Riemann total.
+  domínio: ds, flrw, rn, schwarzschild
+  status: SOBREVIVE

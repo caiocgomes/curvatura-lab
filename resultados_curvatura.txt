@@ -1,0 +1,45 @@
+
+## Schwarzschild
+ponto: {'M': 1.0, 'r': 3.0, 'theta': 1.5707963267948966}
+  R        = 0.000000
+  Ricci2   = 0.000000
+  K        = 0.065844
+  C2       = 0.065844
+  esperado:
+    R: 0.000000 vs 0.000000  [OK]
+    K: 0.065844 vs 0.065844  [OK]
+    C2: 0.065844 vs 0.065844  [OK]
+  nota: Vácuo esférico. K = 48 M^2 / r^6.
+
+## Reissner-Nordström
+ponto: {'M': 1.0, 'Q': 0.5, 'r': 3.0, 'theta': 1.5707963267948966}
+  R        = 0.000000
+  Ricci2   = 3.810395e-05
+  K        = 0.055403
+  C2       = 0.055327
+  esperado:
+    R: 0.000000 vs 0.000000  [OK]
+  nota: Esférico com carga. R = 0; K e C2 diferem.
+
+## de Sitter (patch estático)
+ponto: {'H': 1.0, 'r': 0.5, 'theta': 1.5707963267948966}
+  R        = 12.000000
+  Ricci2   = 36.000000
+  K        = 24.000000
+  C2       = 0.000000
+  esperado:
+    R: 12.000000 vs 12.000000  [OK]
+    Ricci2: 36.000000 vs 36.000000  [OK]
+    K: 24.000000 vs 24.000000  [OK]
+    C2: 0.000000 vs 0.000000  [OK]
+  nota: Maximamente simétrico. C2 = 0.
+
+## FLRW poeira (a=t^(2/3))
+ponto: {'t': 1.0}
+  R        = 1.333333
+  Ricci2   = 1.777778
+  K        = 2.962963
+  C2       = 0.000000
+  esperado:
+    R: 1.333333 vs 1.333333  [OK]
+  nota: R = 4/(3 t^2); K não é constante.
